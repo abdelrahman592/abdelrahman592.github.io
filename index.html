@@ -395,7 +395,7 @@ footer{padding-bottom:104px}
 <section class="hero">
   <p class="hero-kick" data-fade><span data-i18n="kickA"><b>Abdelrahman Ali</b> &middot; AI product &amp; fashion studio</span><span data-i18n="kickB">Based in Cairo &middot; Working worldwide</span></p>
   <div class="hero-title">
-    <h1 id="heroTitle"><span class="row"><span>Abdelrahman Ali<span class="dot">.</span></span></span></h1>
+    <h1 id="heroTitle"><span class="row"><span data-i18n="bT1">Reference in<span class="dot">.</span></span></span><span class="row"><span data-i18n="bT2">Campaign out<span class="dot">.</span></span></span></h1>
   </div>
   <div class="hero-strip" id="heroStrip">
     <figure class="hcard"><img decoding="async" fetchpriority="high" src="preview-v4/photos/gown-limo.webp" alt="Model in an evening gown beside a limousine at night"><figcaption data-i18n="s0t">Fashion</figcaption></figure>
@@ -500,16 +500,6 @@ cards.forEach(function(c,k){var si=order[k];var u=pick(SER[si].filter(ok));var i
   </div>
 
   <div class="cta-row" style="text-align:center"><a class="btn-solid magnet" data-wa data-i18n="ctaProcess" href="https://wa.me/201556528559?text=Hi%20Abdelrahman%2C%20I%27d%20like%20to%20start%20with%20one%20photo%20of%20my%20product.">Send one product photo on WhatsApp &#8599;</a></div>
-</section>
-
-<!-- STATEMENT BAND -->
-<section class="band">
-  <p class="band-kick" data-fade data-i18n="bKick">The idea</p>
-  <h2 class="band-title">
-    <span class="row"><span data-i18n="bT1">Reference in.</span></span>
-    <span class="row"><span data-i18n="bT2">Campaign out.</span></span>
-  </h2>
-  <p class="band-note" data-fade data-i18n="bNote">Every series on this page starts from a simple source photo of the product and ends as a finished campaign image, retouched and reviewed by hand.</p>
 </section>
 
 <!-- WORK -->
@@ -632,7 +622,7 @@ cards.forEach(function(c,k){var si=order[k];var u=pick(SER[si].filter(ok));var i
       <span class="row"><span data-i18n="aT1">The hands</span></span>
       <span class="row"><span data-i18n="aT2">behind it<span class="gold">.</span></span></span>
     </h2>
-    <p class="about-body" data-i18n="aBody" style="margin-top:26px">I'm <b>Abdelrahman</b>, a Cairo-based visual artist with five years of hands-on retouching, photography and video editing, now focused on AI product and fashion imagery. I art-direct every campaign, generate the scenes with AI, then retouch and review each image myself.</p>
+    <p class="about-body" data-i18n="aBody" style="margin-top:26px">I'm <b>Abdelrahman</b>, a Cairo-based visual artist with six years of hands-on retouching, photography and video editing, now focused on AI product and fashion imagery. I art-direct every campaign, generate the scenes with AI, then retouch and review each image myself.</p>
   </div>
 </section>
 
@@ -646,6 +636,7 @@ cards.forEach(function(c,k){var si=order[k];var u=pick(SER[si].filter(ok));var i
   <p data-fade data-i18n="cP">Send one photo of your product and a word about what you need. I reply with ideas, timing and a quote.</p>
   <div class="c-actions" data-fade>
     <a class="btn-solid magnet" data-wa data-i18n="ctaContact" href="https://wa.me/201556528559?text=Hi%20Abdelrahman%2C%20I%27d%20like%20to%20start%20with%20one%20photo%20of%20my%20product.">Send one product photo on WhatsApp &#8599;</a>
+    <p style="margin:14px 0 0;font-size:14px;letter-spacing:.1em;opacity:.75" dir="ltr">+20 155 652 8559</p>
   </div>
   <div class="c-links" data-fade>
     <a class="chan" href="https://www.instagram.com/abdelra7man_alii" rel="noopener">
@@ -846,7 +837,7 @@ if(reduced || !hasGSAP){
   var cnt={v:0}, lc=document.getElementById('loadCount');
   /* split hero wordmark into chars for the kinetic reveal */
   (function(){
-    var t=document.querySelector('#heroTitle .row>span'); if(!t) return;
+    document.querySelectorAll('#heroTitle .row>span').forEach(function(t){
     var out='';
     t.childNodes.forEach(function(n){
       var cls = (n.nodeType===1 && n.classList.contains('dot')) ? 'ch dot' : 'ch';
@@ -854,6 +845,7 @@ if(reduced || !hasGSAP){
       for(var i=0;i<s.length;i++){ var c = s[i]===' ' ? '\u00A0' : s[i]; out += '<span class="'+cls+'">'+c+'</span>'; }
     });
     t.innerHTML=out;
+    });
   })();
   var tl=gsap.timeline();
   tl.to(cnt,{v:100,duration:1,ease:'power2.inOut',onUpdate:function(){ lc.textContent=String(Math.round(cnt.v)).padStart(2,'0'); }})
@@ -981,7 +973,7 @@ st3h:'Finish by hand',st3p:'Every image is retouched and reviewed by hand before
 ctaProcess:'Send one product photo on WhatsApp &#8599;',
 fpH:'Commercial use',fpP:"Every final image and film is yours to use in your ads, store, social and print. Your product assets and logos stay 100% yours. One honest note: AI-generated images follow the generation tools' terms, so exclusive copyright registration cannot be promised.",
 aLabel:'05 &mdash; About',aT1:'The hands',aT2:'behind it<span class="gold">.</span>',
-aBody:"I'm <b>Abdelrahman</b>, a Cairo-based visual artist with five years of hands-on retouching, photography and video editing, now focused on AI product and fashion imagery. I art-direct every campaign, generate the scenes with AI, then retouch and review each image myself.",
+aBody:"I'm <b>Abdelrahman</b>, a Cairo-based visual artist with six years of hands-on retouching, photography and video editing, now focused on AI product and fashion imagery. I art-direct every campaign, generate the scenes with AI, then retouch and review each image myself.",
 cKick:'Contact',cT1:'Got a product photo',cT2:'<span class="acc">ready?</span>',
 cP:'Send one photo of your product and a word about what you need. I reply with ideas, timing and a quote.',
 ctaContact:'Send one product photo on WhatsApp &#8599;',
@@ -1018,7 +1010,7 @@ st3h:'تشطيب باليد',st3p:'كل صورة بتتشطب وبتتراجع �
 ctaProcess:'ابعت صورة منتجك على واتساب ↗',
 fpH:'الاستخدام التجاري',fpP:'كل صورة وفيلم نهائي حقك تستخدمهم في إعلاناتك ومتجرك والسوشيال والطباعة. صور منتجاتك ولوجوهاتك بتفضل ليك 100%. ملاحظة بصراحة: الصور المتولدة بالذكاء الاصطناعي تابعة لشروط أدوات التوليد، فمينفعش نعدك بتسجيل حقوق ملكية حصري.',
 aLabel:'05 — عنّي',aT1:'الإيد اللي',aT2:'ورا الشغل<span class="gold">.</span>',
-aBody:'أنا <b>عبدالرحمن</b>، فيجوال آرتست من القاهرة، عندي خمس سنين خبرة عملية في الريتاتش والتصوير والمونتاج، ودلوقتي مركّز على صور المنتجات والأزياء بالذكاء الاصطناعي. أنا اللي بوجّه كل حملة فنياً، وبولّد المشاهد بالذكاء الاصطناعي، وبعدين بريتاتش وبراجع كل صورة بنفسي.',
+aBody:'أنا <b>عبدالرحمن</b>، فيجوال آرتست من القاهرة، عندي ست سنين خبرة عملية في الريتاتش والتصوير والمونتاج، ودلوقتي مركّز على صور المنتجات والأزياء بالذكاء الاصطناعي. أنا اللي بوجّه كل حملة فنياً، وبولّد المشاهد بالذكاء الاصطناعي، وبعدين بريتاتش وبراجع كل صورة بنفسي.',
 cKick:'تواصل',cT1:'عندك صورة منتجك',cT2:'<span class="acc">جاهزة؟</span>',
 cP:'ابعت صورة واحدة لمنتجك وكلمة عن اللي محتاجه، وهرد عليك بأفكار ومعاد تسليم وسعر.',
 ctaContact:'ابعت صورة منتجك على واتساب ↗',
