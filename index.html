@@ -193,6 +193,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .films-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:clamp(12px,1.6vw,24px);padding:0 var(--pad)}
 .vcard{position:relative;overflow:hidden;border-radius:6px;background:var(--bg2);cursor:pointer;grid-column:span 4;aspect-ratio:9/12}
 .vcard.feat{grid-column:span 8;aspect-ratio:16/10}
+@media(min-width:761px){.films-grid .vcard:nth-child(3),.films-grid .vcard:nth-child(4){grid-column:span 6;aspect-ratio:16/10}}
 @media(max-width:760px){.vcard,.vcard.feat{grid-column:span 12;aspect-ratio:16/10}}
 .vcard video,.vcard img.poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
 .vcard video{opacity:0;transition:opacity .45s}
@@ -654,6 +655,21 @@ cards.forEach(function(c,k){var si=order[k];var u=pick(SER[si].filter(ok));var i
       <span class="who"><b>Email</b><span>abdelrahman95ph@gmail.com</span></span>
       <span class="go">&#8599;</span>
     </a>
+    <a class="chan" href="https://www.fiverr.com/abdelrahman592" rel="noopener">
+      <span class="badge">FV</span>
+      <span class="who"><b>Fiverr</b><span>abdelrahman592</span></span>
+      <span class="go">&#8599;</span>
+    </a>
+    <a class="chan" href="https://mostaql.com/u/abdelrahman592" rel="noopener">
+      <span class="badge">MS</span>
+      <span class="who"><b>Mostaql</b><span>abdelrahman592</span></span>
+      <span class="go">&#8599;</span>
+    </a>
+    <a class="chan" href="https://www.freelancer.com/u/abdelrahmana520" rel="noopener">
+      <span class="badge">FR</span>
+      <span class="who"><b>Freelancer</b><span>abdelrahmana520</span></span>
+      <span class="go">&#8599;</span>
+    </a>
   </div>
 </section>
 
@@ -940,7 +956,7 @@ if(reduced || !hasGSAP){
 
 /* i18n: EN/AR toggle */
 var WA_EN='https://wa.me/201556528559?text=Hi%20Abdelrahman%2C%20I%27d%20like%20to%20start%20with%20one%20photo%20of%20my%20product.';
-var WA_AR='https://wa.me/201556528559?text='+encodeURIComponent('أهلاً عبدالرحمن، حابب أبدأ بصورة واحدة لمنتجي.');
+var WA_AR='https://wa.me/201556528559?text='+encodeURIComponent('أهلاً عبدالرحمن، حابب أبدأ بصورة واحدة لمنتجي');
 var I18N={
 en:{
 nFilms:'Films',nWork:'Work',nProcess:'Process',nAbout:'About',nContact:'Contact',
