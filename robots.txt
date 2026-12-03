@@ -1,3 +1,9 @@
 User-agent: *
 Allow: /
+Disallow: /old.html
+Disallow: /index-backup-20261128.html
+Disallow: /archive-2026-11-27-index.html
+Disallow: /archive-2026-11-27-b-index.html
+Disallow: /preview-full.html
+Disallow: /preview-curated.html
 Sitemap: https://abdelrahman592.github.io/sitemap.xml
