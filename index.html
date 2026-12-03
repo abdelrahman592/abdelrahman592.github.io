@@ -175,7 +175,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .shot img{transform:none}
 .shot .cap{font-size:9px;left:8px;bottom:8px;padding:4px 8px;letter-spacing:.12em}
 .viewall{margin-top:16px}
-.duo{grid-template-columns:1fr 30px 1fr;max-width:none;margin-top:10px;gap:0}.duo-panel{height:auto;aspect-ratio:3/4}.duo-panel img{padding:8px}.duo-link{height:30px;width:30px;margin:0;background:none}.duo-cap{font-size:10px;gap:8px}}
+.duo{grid-template-columns:1fr 30px 1fr;max-width:none;margin-top:10px;gap:0}.duo-panel{height:auto;aspect-ratio:3/4}.duo-panel img{padding:8px}.duo-link{height:30px;width:30px;margin:0;background:none}.duo-cap{font-size:10px;gap:8px}.duo.slim .duo-panel{aspect-ratio:4/5}.duo-tag{top:8px;left:8px;font-size:9px;letter-spacing:.14em;padding:4px 8px}.duo-panel img{padding:30px 8px 8px}}
 .viewall{display:inline-flex;align-items:center;gap:12px;margin-top:clamp(22px,3vw,36px);font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--ink)}
 .viewall b{font-family:var(--anton);font-weight:400;color:var(--acc);font-size:15px;letter-spacing:.1em}
 .viewall i{display:block;width:44px;height:1px;background:var(--acc);transition:width .35s}
@@ -423,7 +423,7 @@ cards.forEach(function(c,k){var si=order[k];var u=pick(SER[si].filter(ok));var i
 }catch(e){}})();
 </script>
   <div class="hero-low">
-    <p class="hero-sub" data-fade data-i18n="heroSub"><b>Campaign images and short ad films</b> for your product, made from one simple photo. Finished by hand, ready for your store, ads and social.</p>
+    <p class="hero-sub" data-fade data-i18n="heroSub"><b>Campaign images and short ad films</b> for your product, starting from one simple photo. Finished by hand, ready for your store, ads and social.</p>
     <div class="hero-cta" data-fade>
       <a class="btn-solid magnet" data-wa data-i18n="ctaStart" href="https://wa.me/201556528559?text=Hi%20Abdelrahman%2C%20I%27d%20like%20to%20start%20with%20one%20photo%20of%20my%20product.">Send one product photo on WhatsApp &#8599;</a>
       <a class="btn-ghost" href="https://www.instagram.com/abdelra7man_alii" rel="noopener">Instagram</a>
@@ -516,7 +516,7 @@ cards.forEach(function(c,k){var si=order[k];var u=pick(SER[si].filter(ok));var i
       <span class="row"><span data-i18n="wT1">Selected</span></span>
       <span class="row"><span data-i18n="wT2">Work<span class="gold">.</span></span></span>
     </h2>
-    <p class="sec-note" data-i18n="wNote">43 campaign images in 4 series. Each series leads with its strongest frames; a source &#8594; result pair is one tap away.</p>
+    <p class="sec-note" data-i18n="wNote">43 campaign images in 4 series. Tap Source &#8594; Result on any series to compare your starting photo with the final image.</p>
     <span class="ghost" aria-hidden="true">43</span>
   </div>
 
@@ -610,12 +610,12 @@ cards.forEach(function(c,k){var si=order[k];var u=pick(SER[si].filter(ok));var i
   </div>
   <div class="steps">
     <div class="step reveal"><span class="n">01</span><h3 data-i18n="st1h">Send one photo</h3><p data-i18n="st1p">Send a simple photo of your product on WhatsApp. That is all it takes to start. If I need more, I will ask.</p></div>
-    <div class="step reveal"><span class="n">02</span><h3 data-i18n="st2h">Generate &amp; upscale</h3><p data-i18n="st2p">Concept scenes are generated with AI and upscaled for high-resolution detail.</p></div>
+    <div class="step reveal"><span class="n">02</span><h3 data-i18n="st2h">Generate &amp; upscale</h3><p data-i18n="st2p">Scenes are generated with AI from your photo and upscaled for high-resolution detail.</p></div>
     <div class="step reveal"><span class="n">03</span><h3 data-i18n="st3h">Finish by hand</h3><p data-i18n="st3p">Every image is retouched and reviewed by hand before delivery. Films are edited to a final cut.</p></div>
   </div>
   <div class="cta-row"><a class="btn-solid magnet" data-wa data-i18n="ctaProcess" href="https://wa.me/201556528559?text=Hi%20Abdelrahman%2C%20I%27d%20like%20to%20start%20with%20one%20photo%20of%20my%20product.">Send one product photo on WhatsApp &#8599;</a></div>
   <div class="fineprint">
-    <div style="grid-column:1/-1;max-width:640px"><h4 data-i18n="fpH">Commercial use</h4><p data-i18n="fpP">Every final image and film is yours to use in your ads, store, social and print. Your product assets and logos stay 100% yours. AI-generated images follow the generation tools' terms, so exclusive copyright registration cannot be promised.</p></div>
+    <div style="grid-column:1/-1;max-width:640px"><h4 data-i18n="fpH">Commercial use</h4><p data-i18n="fpP">Every final image and film is yours to use in your ads, store, social and print. Your product assets and logos stay yours. AI-generated images follow the generation tools' terms, so exclusive copyright registration cannot be promised.</p></div>
   </div>
 </section>
 
@@ -639,7 +639,7 @@ cards.forEach(function(c,k){var si=order[k];var u=pick(SER[si].filter(ok));var i
     <span class="row" style="display:block;overflow:hidden"><span style="display:inline-block" data-i18n="cT1">Got a product photo</span></span>
     <span class="row" style="display:block;overflow:hidden"><span style="display:inline-block" data-i18n="cT2"><span class="acc">ready?</span></span></span>
   </h2>
-  <p data-fade data-i18n="cP">Send one photo of your product and a word about what you need. I reply with ideas, timing and a quote.</p>
+  <p data-fade data-i18n="cP">Send one photo of your product and a word about what you need. I reply with ideas and a quote.</p>
   <div class="c-actions" data-fade>
     <a class="btn-solid magnet" data-wa data-i18n="ctaContact" href="https://wa.me/201556528559?text=Hi%20Abdelrahman%2C%20I%27d%20like%20to%20start%20with%20one%20photo%20of%20my%20product.">Send one product photo on WhatsApp &#8599;</a>
     <p style="margin:14px 0 0;font-size:14px;letter-spacing:.1em;opacity:.75" dir="ltr">+20 155 652 8559</p>
@@ -967,7 +967,7 @@ en:{
 nFilms:'Films',nWork:'Work',nProcess:'Process',nAbout:'About',nContact:'Contact',
 kickA:'<b>Abdelrahman Ali</b> &middot; AI product &amp; fashion studio',kickB:'Based in Cairo &middot; Working worldwide',
 navWa:'WhatsApp &#8599;',
-heroSub:'<b>Campaign images and short ad films</b> for your product, made from one simple photo. Finished by hand, ready for your store, ads and social.',
+heroSub:'<b>Campaign images and short ad films</b> for your product, starting from one simple photo. Finished by hand, ready for your store, ads and social.',
 ctaStart:'Send one product photo on WhatsApp &#8599;',
 pLabel:'01 &mdash; Proof',pT1:'Source &#8594;',pT2:'Result<span class="gold">.</span>',
 pNote:'Every campaign starts from a simple photo of your product. Same product, new scene: shape, colour and logo are checked against your photo before delivery.',
@@ -976,10 +976,10 @@ fLabel:'02 &mdash; Films',fT1:'AI Ad',fT2:'Films<span class="gold">.</span>',
 fNote:'Short ad films built with AI from product and character references, edited to final cut. Preview each film in motion, tap to watch with sound.',
 rHead:'Each film: its reference sheet &rarr; the result',
 rc1:'Reference sheet: clothes, model and location',rc2:'Reference sheet: model, outfit pieces and location',rc3:'Reference sheet: model and product',rc4:'Reference sheet: product photo',
-bKick:'The idea',bT1:'Reference in.',bT2:'Campaign out.',
+bKick:'The idea',bT1:'Reference in<span class="dot">.</span>',bT2:'Campaign out<span class="dot">.</span>',
 bNote:'Every series on this page starts from a simple source photo of the product and ends as a finished campaign image, retouched and reviewed by hand.',
 wLabel:'03 &mdash; Work',wT1:'Selected',wT2:'Work<span class="gold">.</span>',
-wNote:'61 campaign images in 8 series. Each series leads with its strongest frames; a source &#8594; result pair is one tap away.',
+wNote:'61 campaign images in 8 series. Tap Source &#8594; Result on any series to compare your starting photo with the final image.',
 jump:'Jump to a series',srcBtn:'Source &#8594; Result',vAll:'images &middot; View all',
 s0t:'Classic Sneaker',s0g:'Floating hero, stitching macro and street style.',s6t:'Skincare Ritual',s6g:'Lather, glass and fresh ingredients.',s7t:'Gold Hair-Care',s7g:'Black and gold bottles in a golden glow.',s1t:'Monochrome Derby',s1g:'Black-on-black studio light, floating form.',
 s2t:'Stiletto Heels',s2g:'Mirror finishes, floating pairs and cream leather.',
@@ -990,14 +990,14 @@ s6t:'Skincare Ritual',s6g:'Lather, glass and fresh ingredients.',
 prLabel:'04 &mdash; Process',prT1:'How the work',prT2:'is made<span class="gold">.</span>',
 prNote:'Each image is generated with AI, upscaled to high-resolution detail, then retouched and reviewed by hand before delivery. Films follow the same path: reference preparation, generation, edit, review.',
 st1h:'Send one photo',st1p:'Send a simple photo of your product on WhatsApp. That is all it takes to start. If I need more, I will ask.',
-st2h:'Generate &amp; upscale',st2p:'Concept scenes are generated with AI and upscaled for high-resolution detail.',
+st2h:'Generate &amp; upscale',st2p:'Scenes are generated with AI from your photo and upscaled for high-resolution detail.',
 st3h:'Finish by hand',st3p:'Every image is retouched and reviewed by hand before delivery. Films are edited to a final cut.',
 ctaProcess:'Send one product photo on WhatsApp &#8599;',
-fpH:'Commercial use',fpP:"Every final image and film is yours to use in your ads, store, social and print. Your product assets and logos stay 100% yours. AI-generated images follow the generation tools' terms, so exclusive copyright registration cannot be promised.",
+fpH:'Commercial use',fpP:"Every final image and film is yours to use in your ads, store, social and print. Your product assets and logos stay yours. AI-generated images follow the generation tools' terms, so exclusive copyright registration cannot be promised.",
 aLabel:'05 &mdash; About',aT1:'Behind',aT2:'the work<span class="gold">.</span>',
 aBody:"I'm <b>Abdelrahman</b>, a Cairo-based visual artist with six years of hands-on retouching, photography and video editing, now focused on AI product and fashion imagery. I art-direct every campaign, generate the scenes with AI, then retouch and review each image myself.",
 cKick:'Contact',cT1:'Got a product photo',cT2:'<span class="acc">ready?</span>',
-cP:'Send one photo of your product and a word about what you need. I reply with ideas, timing and a quote.',
+cP:'Send one photo of your product and a word about what you need. I reply with ideas and a quote.',
 ctaContact:'Send one product photo on WhatsApp &#8599;',
 ftA:'Based in Cairo, Egypt &middot; Available for projects worldwide'
 },
@@ -1005,7 +1005,7 @@ ar:{
 nFilms:'أفلام',nWork:'الشغل',nProcess:'الخطوات',nAbout:'عنّي',nContact:'تواصل',
 kickA:'<b>عبدالرحمن علي</b> · استوديو منتجات وأزياء بالذكاء الاصطناعي',kickB:'من القاهرة · شغل مع العالم',
 navWa:'واتساب &#8599;',
-heroSub:'<b>صور حملات وأفلام إعلانية بالذكاء الاصطناعي</b> لمنتجك، من صورة واحدة بسيطة. تشطيب باليد، وجاهز لمتجرك وإعلاناتك والسوشيال.',
+heroSub:'<b>صور حملات وأفلام إعلانية بالذكاء الاصطناعي</b> لمنتجك، بتبدأ من صورة واحدة بسيطة. تشطيب باليد، وجاهز لمتجرك وإعلاناتك والسوشيال.',
 ctaStart:'ابعت صورة منتجك على واتساب ↗',
 pLabel:'01 — البرهان',pT1:'من صورة',pT2:'لنتيجة<span class="gold">.</span>',
 pNote:'كل حملة بتبدأ من صورة بسيطة لمنتجك. نفس المنتج في مشهد جديد، وبنراجع الشكل واللون واللوجو على صورتك قبل التسليم.',
@@ -1014,10 +1014,10 @@ fLabel:'02 — الأفلام',fT1:'أفلام إعلانية',fT2:'بالذكا
 fNote:'أفلام إعلانية قصيرة اتبنت بالذكاء الاصطناعي من مراجع للمنتج والشخصية، واتمونتجت لنسخة نهائية. شوف كل فيلم وهو بيتحرك، ودوس عليه عشان تسمعه بالصوت.',
 rHead:'كل فيلم: شيت المرجع ← النتيجة',
 rc1:'شيت مرجع: الهدوم، الموديل، واللوكيشن',rc2:'شيت مرجع: الموديل، قطع اللبس، واللوكيشن',rc3:'شيت مرجع: الموديل والمنتج',rc4:'شيت مرجع: صورة المنتج',
-bKick:'الفكرة',bT1:'صورة تدخل.',bT2:'حملة تطلع.',
+bKick:'الفكرة',bT1:'صورة تدخل<span class="dot">.</span>',bT2:'حملة تطلع<span class="dot">.</span>',
 bNote:'كل سلسلة في الصفحة دي بتبدأ من صورة بسيطة للمنتج وبتنتهي كصورة حملة نهائية، متشطبة ومراجعة باليد.',
 wLabel:'03 — الشغل',wT1:'شغل',wT2:'مختار<span class="gold">.</span>',
-wNote:'61 صورة حملة في 8 سلاسل. كل سلسلة بتبدأ بأقوى لقطاتها، ومقارنة الصورة ← النتيجة على بعد ضغطة واحدة.',
+wNote:'61 صورة حملة في 8 سلاسل. دوس على الصورة ← النتيجة في أي سلسلة وقارن الصورة الأصلية بالنتيجة النهائية.',
 jump:'روح لسلسلة',srcBtn:'الصورة ← النتيجة',vAll:'صور · شوف الكل',
 s0t:'سنيكر كلاسيك',s0g:'لقطة طايرة، ماكرو للخياطة، وستايل شارع.',s6t:'طقس العناية بالبشرة',s6g:'رغوة وزجاج ومكونات طازجة.',s7t:'عناية بالشعر دهبي',s7g:'زجاجات أسود ودهبي في توهج دهبي.',s1t:'ديربي أسود',s1g:'إضاءة استوديو أسود على أسود، وشكل طائر.',
 s2t:'كعب ستيليتو',s2g:'تشطيبات مرايا، أزواج طايرة، وجلد كريمي.',
@@ -1028,14 +1028,14 @@ s6t:'عناية بالبشرة',s6g:'رغوة، زجاج، ومكونات طاز
 prLabel:'04 — الخطوات',prT1:'الشغل ده',prT2:'بيتعمل إزاي<span class="gold">.</span>',
 prNote:'كل صورة بتتولد بالذكاء الاصطناعي، وبتترفع جودتها لتفاصيل عالية الدقة، وبعدين بتتشطب وبتتراجع باليد قبل التسليم. الأفلام ماشية بنفس الطريق: تجهيز المرجع، توليد، مونتاج، مراجعة.',
 st1h:'ابعت صورة واحدة',st1p:'ابعت صورة بسيطة لمنتجك على واتساب. دي كل الحاجة اللي محتاجاها عشان أبدأ. لو محتاج حاجة تاني، هطلب منك.',
-st2h:'توليد ورفع جودة',st2p:'مشاهد بأفكار مختلفة بتتولد بالذكاء الاصطناعي وبتترفع لتفاصيل عالية الدقة.',
+st2h:'توليد ورفع جودة',st2p:'المشاهد بتتولد بالذكاء الاصطناعي من صورتك وبتترفع لتفاصيل عالية الدقة.',
 st3h:'تشطيب باليد',st3p:'كل صورة بتتشطب وبتتراجع باليد قبل التسليم. الأفلام بتتمونتج لقص نهائي.',
 ctaProcess:'ابعت صورة منتجك على واتساب ↗',
-fpH:'الاستخدام التجاري',fpP:'كل صورة وفيلم نهائي حقك تستخدمهم في إعلاناتك ومتجرك والسوشيال والطباعة. صور منتجاتك ولوجوهاتك بتفضل ليك 100%. الصور المتولدة بالذكاء الاصطناعي تابعة لشروط أدوات التوليد، فمينفعش نعدك بتسجيل حقوق ملكية حصري.',
+fpH:'الاستخدام التجاري',fpP:'كل صورة وفيلم نهائي حقك تستخدمهم في إعلاناتك ومتجرك والسوشيال والطباعة. صور منتجاتك ولوجوهاتك بتفضل ليك. الصور المتولدة بالذكاء الاصطناعي تابعة لشروط أدوات التوليد، فمينفعش نعدك بتسجيل حقوق ملكية حصري.',
 aLabel:'05 — عنّي',aT1:'ورا',aT2:'الشغل<span class="gold">.</span>',
 aBody:'أنا <b>عبدالرحمن</b>، فيجوال آرتست من القاهرة، عندي ست سنين خبرة عملية في الريتاتش والتصوير والمونتاج، ودلوقتي مركّز على صور المنتجات والأزياء بالذكاء الاصطناعي. أنا اللي بوجّه كل حملة فنياً، وبولّد المشاهد بالذكاء الاصطناعي، وبعدين بريتاتش وبراجع كل صورة بنفسي.',
 cKick:'تواصل',cT1:'عندك صورة منتجك',cT2:'<span class="acc">جاهزة؟</span>',
-cP:'ابعت صورة واحدة لمنتجك وكلمة عن اللي محتاجه، وهرد عليك بأفكار ومعاد تسليم وسعر.',
+cP:'ابعت صورة واحدة لمنتجك وكلمة عن اللي محتاجه، وهرد عليك بأفكار وسعر.',
 ctaContact:'ابعت صورة منتجك على واتساب ↗',
 ftA:'من القاهرة، مصر · متاح لمشاريع في أي مكان'
 }};
@@ -1050,8 +1050,8 @@ I18N.ar.s0t="فاشون";I18N.ar.s0g="تراكات، ستايل شارع، جي�
 I18N.ar.s1t="جزم";I18N.ar.s1g="سنيكرز ودربي وكعب، طايرة وعلى الرجل.";
 I18N.ar.s2t="شنط ونضارات";I18N.ar.s2g="كروك وثعبان وشنطة على أخضر، ونضارات.";
 I18N.ar.s3t="عناية وعطور";I18N.ar.s3g="عناية بالشعر دهبي، بشرة في الإيد، وعطر الصحرا.";
-I18N.en.wNote="43 campaign images in 4 series. Each series leads with its strongest frames; a source &#8594; result pair is one tap away.";
-I18N.ar.wNote="43 صورة حملة في 4 سلاسل. كل سلسلة بتبدأ بأقوى لقطاتها، ومقارنة الصورة ← النتيجة على بعد ضغطة واحدة.";
+I18N.en.wNote="43 campaign images in 4 series. Tap Source &#8594; Result on any series to compare your starting photo with the final image.";
+I18N.ar.wNote="43 صورة حملة في 4 سلاسل. دوس على الصورة ← النتيجة في أي سلسلة وقارن الصورة الأصلية بالنتيجة النهائية.";
 function setLang(l){ lang=(l==='ar')?'ar':'en'; var d=I18N[lang];
   document.querySelectorAll('[data-i18n]').forEach(function(el){ var k=el.getAttribute('data-i18n'); if(d[k]!=null) el.innerHTML=d[k]; });
   document.querySelectorAll('[data-wa]').forEach(function(a){ a.setAttribute('href', lang==='ar'?WA_AR:WA_EN); });
