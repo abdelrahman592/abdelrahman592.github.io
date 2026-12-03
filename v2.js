@@ -4,7 +4,7 @@ ready(function(){try{
 var $=function(s,r){return (r||document).querySelector(s)},$$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
 var rtl=function(){return document.documentElement.dir==='rtl'};
 var D={en:{all:'All',tabs:['Fashion','Footwear','Bags & Eyewear','Beauty & Fragrance'],more:'Show all work',less:'Show fewer',ref:'Reference',res:'Result',hint:'Drag to compare the source photo with the final campaign image.',note:'Every image below is a finished campaign piece. Filter by category, tap any image to enlarge.',x:'of'},
-ar:{all:'الكل',tabs:['أزياء','أحذية','شنط ونظارات','عناية وعطور'],more:'شوف كل الشغل',less:'اعرض أقل',ref:'الأصل',res:'النتيجة',hint:'اسحب وقارن الصورة الأصلية بالنتيجة النهائية.',note:'كل صورة هنا حملة جاهزة. اختار القسم ودوس على أي صورة لتكبيرها.',x:'من'}};
+ar:{all:'الكل',tabs:['أزياء','أحذية','شنط ونظارات','عناية وعطور'],more:'شوف كل الأعمال',less:'اعرض أقل',ref:'الأصل',res:'النتيجة',hint:'اسحب وقارن الصورة الأصلية بالنتيجة النهائية.',note:'كل صورة هنا حملة جاهزة. اختار القسم واضغط على أي صورة لتكبيرها.',x:'من'}};
 var t=function(){return rtl()?D.ar:D.en};
 
 /* ---- compare sliders from existing proof pairs ---- */
@@ -24,6 +24,30 @@ if(proof&&pairs.length){
  });
  var last=$$('.cta-row',proof)[0];proof.insertBefore(row,last||null);
  var hint=document.createElement('p');hint.className='cmp-hint';row.after(hint);
+ /* cycle through all proof pairs; reference and result always change together */
+ var pool=[],seenR={};
+ $$('figure.duo[data-duo]').forEach(function(d){var a=$('.duo-ref img',d),b=$('.duo-res img',d);if(!a||!b)return;var ra=a.getAttribute('src');if(seenR[ra])return;seenR[ra]=1;pool.push({ref:ra,res:b.getAttribute('src'),ra:a.alt,rb:b.alt});});
+ if(pool.length>cmps.length&&!(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)){
+  var shown=cmps.map(function(f,i){var r=$('.cmp-ref img',f).getAttribute('src');for(var k=0;k<pool.length;k++)if(pool[k].ref===r)return k;return i});
+  cmps.forEach(function(f,i){
+   var over=false,vis=false,busy=false;
+   f.addEventListener('pointerenter',function(){over=true});f.addEventListener('pointerleave',function(){over=false});
+   f.addEventListener('touchstart',function(){over=true;clearTimeout(f.__h);f.__h=setTimeout(function(){over=false},9000)},{passive:true});
+   if('IntersectionObserver' in window)new IntersectionObserver(function(es){vis=es[0].isIntersecting}).observe(f);
+   function next(){var k;do{k=(shown[i]+1)%pool.length}while(shown.indexOf(k)>-1&&k!==shown[i]);return k}
+   function tick(){
+    if(document.hidden||over||!vis||busy||f.__u&&f.__drag)return;
+    var k=next(),P=pool[k],ia=new Image(),ib=new Image(),n=0;busy=true;
+    function go(){if(++n<2)return;
+     f.classList.add('swap');
+     setTimeout(function(){var im=$$('img',f);var rimg=$('.cmp-ref img',f),simg=f.querySelector(':scope > img');
+      rimg.src=P.ref;rimg.alt=P.ra||'';simg.src=P.res;simg.alt=P.rb||'';shown[i]=k;f.__set(50);
+      requestAnimationFrame(function(){f.classList.remove('swap');busy=false});},520);}
+    ia.onload=ib.onload=go;ia.onerror=ib.onerror=function(){busy=false};ia.src=P.ref;ib.src=P.res;
+   }
+   setInterval(tick,5200+i*1700);
+  });
+ }
  if('IntersectionObserver' in window){
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;var f=e.target;io.unobserve(f);if(f.__u)return;
    var t0=null,from=96,to=50,d=1500;
