@@ -43,7 +43,7 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 #loader .mono span{color:var(--acc)}
 #loader .count{position:absolute;right:var(--pad);bottom:calc(var(--pad) - 8px);font-family:var(--anton);font-size:clamp(40px,7vw,90px);color:rgba(244,239,230,.28)}
 #loader .tag{font-size:12px;letter-spacing:.35em;text-transform:uppercase;color:var(--mut)}
-#loader{animation:loaderhide .6s ease 4s forwards}
+#loader{animation:loaderhide .6s ease 2.4s forwards}
 @keyframes loaderhide{to{opacity:0;visibility:hidden}}
 
 /* ---------- cursor ---------- */
@@ -342,6 +342,7 @@ html[dir=rtl] body{letter-spacing:0}
 html[dir=rtl] .nav .brand,html[dir=rtl] .nav ul a,html[dir=rtl] .sec-label,html[dir=rtl] .hero-kick,html[dir=rtl] .sindex-label,html[dir=rtl] .refstrip-head,html[dir=rtl] .band-kick,html[dir=rtl] .contact .c-kick,html[dir=rtl] footer,html[dir=rtl] .fineprint h4,html[dir=rtl] .srcbtn,html[dir=rtl] .viewall,html[dir=rtl] .shot .cap,html[dir=rtl] .duo-tag,html[dir=rtl] .hcard figcaption,html[dir=rtl] .series-id{letter-spacing:.04em;text-transform:none}
 html[dir=rtl] .sec-title,html[dir=rtl] .series-title,html[dir=rtl] .band-title,html[dir=rtl] .contact h2,html[dir=rtl] .step h3{font-family:'Space Grotesk',Tahoma,Arial,sans-serif;font-weight:700;text-transform:none;letter-spacing:0;line-height:1.2}
 html[dir=rtl] .series-tag{text-align:left}
+html[dir=rtl] .chan .who span{direction:ltr;unicode-bidi:isolate}
 html[dir=rtl] .sec-label::after{display:none}
 .about-body{max-width:640px;color:var(--mut);font-size:clamp(15px,1.4vw,19px);line-height:1.75}
 .about-body b{color:var(--ink);font-weight:600}
@@ -870,9 +871,9 @@ if(reduced || !hasGSAP){
     });
   })();
   var tl=gsap.timeline();
-  tl.to(cnt,{v:100,duration:1,ease:'power2.inOut',onUpdate:function(){ lc.textContent=String(Math.round(cnt.v)).padStart(2,'0'); }})
-    .to('#loader .mono',{yPercent:-110,duration:.5,ease:'power3.in'},'+=.1')
-    .to(loader,{yPercent:-100,duration:.8,ease:'power4.inOut'},'-=.2')
+  tl.to(cnt,{v:100,duration:.45,ease:'power2.inOut',onUpdate:function(){ lc.textContent=String(Math.round(cnt.v)).padStart(2,'0'); }})
+    .to('#loader .mono',{yPercent:-110,duration:.4,ease:'power3.in'},'+=.05')
+    .to(loader,{yPercent:-100,duration:.7,ease:'power4.inOut'},'-=.15')
     .set(loader,{display:'none'})
     .from('#heroTitle .ch',{yPercent:112,rotate:5,duration:.9,stagger:.018,ease:'power4.out'},'-=.45')
     .from('[data-fade]',{y:26,opacity:0,duration:.8,stagger:.1,ease:'power3.out'},'-=.6')
