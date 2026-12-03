@@ -34,10 +34,10 @@ if(proof&&pairs.length){
    f.addEventListener('pointerenter',function(){over=true});f.addEventListener('pointerleave',function(){over=false});
    f.addEventListener('touchstart',function(){over=true;clearTimeout(f.__h);f.__h=setTimeout(function(){over=false},9000)},{passive:true});
    if('IntersectionObserver' in window)new IntersectionObserver(function(es){vis=es[0].isIntersecting}).observe(f);
-   function next(){var k;do{k=(shown[i]+1)%pool.length}while(shown.indexOf(k)>-1&&k!==shown[i]);return k}
+   function next(){for(var o=1;o<=pool.length;o++){var k=(shown[i]+o)%pool.length;if(shown.indexOf(k)<0)return k}return shown[i]}
    function tick(){
-    if(document.hidden||over||!vis||busy||f.__u&&f.__drag)return;
-    var k=next(),P=pool[k],ia=new Image(),ib=new Image(),n=0,prev=shown[i];busy=true;shown[i]=k;
+    if(document.hidden||over||!vis||busy)return;
+    var k=next();if(k===shown[i])return;var P=pool[k],ia=new Image(),ib=new Image(),n=0,prev=shown[i];busy=true;shown[i]=k;
     function go(){if(++n<2)return;
      f.classList.add('swap');
      setTimeout(function(){var im=$$('img',f);var rimg=$('.cmp-ref img',f),simg=f.querySelector(':scope > img');
