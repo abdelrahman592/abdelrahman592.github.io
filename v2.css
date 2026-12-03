@@ -61,3 +61,4 @@ html[dir=rtl] .gal-more button,html[dir=rtl] .cmp .cmp-tag{letter-spacing:.04em;
 .v2lb .x{top:16px;right:16px}.v2lb .pv{left:14px;top:50%;margin-top:-24px}.v2lb .nx{right:14px;top:50%;margin-top:-24px}
 .v2lb .ct{position:absolute;bottom:16px;left:0;right:0;text-align:center;color:rgba(244,239,230,.7);font-size:12px;letter-spacing:.14em}
 @media(prefers-reduced-motion:reduce){.gal-item{animation:none}}
+@media(max-width:760px){.refstrip{padding:4px 20px 34px;gap:26px}.refpair .pair{display:grid;grid-template-columns:1fr 22px 1fr;gap:6px;align-items:stretch}.refpair .refimg{width:100%;height:auto;aspect-ratio:3/4;object-fit:contain;background:#16120e;border-radius:6px;padding:4px}.refpair .filmthumb{width:100%;height:auto;aspect-ratio:3/4;border-radius:6px}.refpair .arr{align-self:center;text-align:center}.refcap{padding:0 2px;margin-top:10px;font-size:12px;line-height:1.4}}
