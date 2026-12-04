@@ -163,7 +163,7 @@ var steps=$$('#steps li'),proofBar=$('#proofBar');
 function proofUpdate(){
   var r=proof.getBoundingClientRect(),H=window.innerHeight,total=r.height-H,p=C(-r.top/total);
   if(r.bottom<-50||r.top>H+50)return;
-  var W=window.innerWidth,mob=W<900,u=(mob?Math.min(W/430,H/1100):Math.min(W/1440,H/900))*0.76,xs=mob?.42:1,ys=mob?.72:1;
+  var W=window.innerWidth,mob=W<900,rtl=document.documentElement.dir==='rtl',u=(mob?Math.min(W/430,H/1100):Math.min(W/1440,H/900))*0.76,xs=mob?.42:1,ys=mob?.72:1;
   var appear=P(p,0,.08),spread=P(p,.12,.40),conv=P(p,.50,.66),land=P(p,.62,.78),fin=P(p,.80,1);
   var k=spread*(1-conv),sc=L(1,.88,conv);
   var sr=stage.getBoundingClientRect(),cx=sr.left||W*.5,cy=sr.top||H*(mob?.52:.55);
@@ -184,11 +184,11 @@ function proofUpdate(){
     else{el.style.opacity=C((spread-.12)*4)*(1-P(p,.52,.62));}
     var chip=el.querySelector('.chip');if(chip)chip.style.opacity=(key==='ref'?appear:C((spread-.5)*3))*(1-conv);
   });
-  var res=lyrs.res,rs=mob?.62:1;
+  var res=lyrs.res,rs=mob?.62:(rtl?.76:1);
   var rw=480*u*rs,rh=600*u*rs;
   res.style.width=rw+'px';res.style.height=rh+'px';res.style.left=-rw/2+'px';res.style.top=-rh/2+'px';
-  var rxmin=mob?10:W*.5, rymin=mob?40:60;
-  var rx=C(0,rxmin-cx+rw/2,W-40-cx-rw/2), ry=C(0,rymin-cy+rh/2,ymax-cy-rh/2);
+    var rxmin=mob?10:(rtl?10:W*.5+64), rxmax=mob?W-40:(rtl?W*.5-40:W-40), rymin=mob?40:60;
+  var rx=C(0,rxmin-cx+rw/2,rxmax-cx-rw/2), ry=C(0,rymin-cy+rh/2,ymax-cy-rh/2);
   res.style.opacity=land;res.style.transform='translate3d('+rx+'px,'+ry+'px,'+L(-200,60,land)+'px) scale('+(L(.8,1+fin*.04,land))+')';
   res.style.filter='blur('+((1-land)*10)+'px)';res.style.clipPath='polygon(0 0,'+L(0,140,land)+'% 0,'+L(-40,100,land)+'% 100%,0 100%)';
   stage.style.transform='rotateY('+(Math.sin(p*5)*6)+'deg) rotateX('+(Math.cos(p*4)*2)+'deg)';
@@ -197,6 +197,7 @@ function proofUpdate(){
 }
 
 /* ---------- films ---------- */
+var navEl=document.getElementById('nav');function setNavH(){if(navEl)document.documentElement.style.setProperty('--navh',navEl.offsetHeight+'px')}setNavH();addEventListener('resize',setNavH);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(setNavH);
 var films=$$('.film');
 var fio=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target.querySelector('video');
   if(e.isIntersecting){if(!v.src){v.src=v.dataset.src}var pr=v.play();if(pr&&pr.catch)pr.catch(function(){})}else{v.pause()}})},{threshold:.55});
