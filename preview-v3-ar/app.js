@@ -190,7 +190,7 @@ function renderWork(){
     var meta=s.vid?(t('lbFilm')+' '+s.dur):plural(s.cnt);
     b.innerHTML='<img loading="lazy" src="'+cover+'" alt="'+seriesTitle(s,i)+'">'+(s.vid?'<span class="play">▶</span>':'')+'<span class="card-t"><span class="m"><span>'+s.no+' / 18</span><span>'+meta+'</span></span><h3 class="h">'+seriesTitle(s,i)+'</h3><p>'+seriesCap(s,i)+'</p></span>';
     b.addEventListener('click',function(){openLb(s)});track.appendChild(b);
-    var j=document.createElement('button');j.innerHTML='<span>'+s.no+'</span>'+seriesTitle(s,i);j.addEventListener('click',function(){openLb(s)});jump.appendChild(j);
+    var j=document.createElement('button');j.innerHTML='<span>'+s.no+'</span><i>'+seriesTitle(s,i)+'</i>';j.addEventListener('click',function(){openLb(s)});jump.appendChild(j);
   });
 }
 renderWork();
