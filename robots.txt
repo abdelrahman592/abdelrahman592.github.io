@@ -8,4 +8,5 @@ Disallow: /preview-full.html
 Disallow: /preview-curated.html
 Disallow: /preview/
 Disallow: /preview-v3/
+Disallow: /preview-v3-ar/
 Sitemap: https://abdelrahman592.github.io/sitemap.xml
