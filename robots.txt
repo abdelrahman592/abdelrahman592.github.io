@@ -7,4 +7,5 @@ Disallow: /archive-2026-11-27-b-index.html
 Disallow: /preview-full.html
 Disallow: /preview-curated.html
 Disallow: /preview/
+Disallow: /preview-v3/
 Sitemap: https://abdelrahman592.github.io/sitemap.xml
