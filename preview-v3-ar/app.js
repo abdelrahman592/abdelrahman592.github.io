@@ -177,7 +177,7 @@ function proofUpdate(){
 var navEl=document.getElementById('nav');function setNavH(){if(navEl)document.documentElement.style.setProperty('--navh',navEl.offsetHeight+'px')}setNavH();addEventListener('resize',setNavH);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(setNavH);
 var films=$$('.film');
 var fio=new IntersectionObserver(function(es){es.forEach(function(e){var v=e.target.querySelector('video');
-  if(e.isIntersecting){if(!v.src){v.src=v.dataset.src}var pr=v.play();if(pr&&pr.catch)pr.catch(function(){})}else{v.pause()}})},{threshold:.55});
+  if(e.isIntersecting){if(!v.src){v.src=v.dataset.src}v.addEventListener('playing',function(){v.classList.add('on')},{once:true});var pr=v.play();if(pr&&pr.catch)pr.catch(function(){})}else{v.pause()}})},{threshold:.55});
 films.forEach(function(f){fio.observe(f);f.addEventListener('click',function(){openLb({vid:f.dataset.src,poster:f.querySelector('video').poster,t:f.dataset.title,no:t('lbFilm'),cap:t('lbPreview'),cnt:0,im:[],single:true})})});
 
 /* ---------- work track ---------- */
