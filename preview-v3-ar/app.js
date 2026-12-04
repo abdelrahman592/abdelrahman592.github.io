@@ -63,9 +63,9 @@ hT1:'Reference in<b>.</b>',hT2:'Campaign out<b>.</b>',
 tC0:'Footwear',tC1:'Bags',tC2:'Fragrance',tC3:'Skincare',
 heroSub:'<b>Campaign images and short ad films</b> for your product, starting from one simple photo. Finished by hand, ready for your store, ads and social.',
 ctaStart:'Send one product photo on WhatsApp ↗',
-pLabel:'01 — Proof',pH:'Source <b>→</b> Result<b>.</b>',
+pLabel:'01 — Proof',pH:'Source <b class="g">→</b> Result<b>.</b>',
 pNote:'Every campaign starts from a simple photo of your product. Same product, new scene: shape, colour and logo are checked against your photo before delivery.',
-c1:'01 Source photo',c2:'02 Logo · checked',c3:'03 New scene',c4:'04 Colour · checked',c5:'05 Shape · checked',c6:'Final campaign image',
+c1:'01 Source photo',pk0:'Source photo',pk1:'Logo · checked',pk2:'Colour · checked',pk3:'Shape · checked',c2:'02 Logo · checked',c3:'03 New scene',c4:'04 Colour · checked',c5:'05 Shape · checked',c6:'Final campaign image',
 st1:'01 Send one photo',st2:'02 Generate &amp; upscale',st3:'03 Finish by hand',st4:'04 Delivered',
 fLabel:'02 — Films',fTitle:'AI Ad<br>Films<b>.</b>',
 fNote:'Short ad films built with AI from product and character references, edited to final cut. Preview each film in motion, tap to watch with sound.',
@@ -81,7 +81,7 @@ p3h:'Finish by hand',p3p:'Every image is retouched and reviewed by hand before d
 fpTitle:'Commercial use',fpP:'Every final image and film is yours to use in your ads, store, social and print. Your product assets and logos stay yours. AI-generated images follow the generation tools\' terms, so exclusive copyright registration cannot be promised.',
 aLabel:'05 — About',aTitle:'Behind<br>the work<b>.</b>',
 aBody:'I\'m <b>Abdelrahman</b>, a Giza-based visual artist with six years of hands-on retouching, photography and video editing, now focused on AI product and fashion imagery. I art-direct every campaign, generate the scenes with AI, then retouch and review each image myself.',
-cKick:'Contact',cTitle:'Got a product photo<br>ready<b>?</b>',
+cKick:'Contact',cTitle:'Got a product photo<br>ready<b class="g">?</b>',
 cP:'Send one photo of your product and a word about what you need. I reply with ideas and a quote.',
 ctaContact:'Send one product photo on WhatsApp ↗',
 lPhone:'Phone',lMail:'Email',lMostaql:'Mostaql',lFreelancer:'Freelancer',ftB:'Based in Giza · Working worldwide',
@@ -96,9 +96,9 @@ hT1:'تدخل بصورة<b>.</b>',hT2:'تطلع بحملة<b>.</b>',
 tC0:'أحذية',tC1:'شنط',tC2:'عطور',tC3:'سكين كير',
 heroSub:'<b>صور حملات وأفلام إعلانية قصيرة</b> لمنتجك، وكل اللي محتاجه منك صورة واحدة بسيطة. وأنا بظبطها بإيدي وتطلع جاهزة لمتجرك وإعلاناتك والسوشيال ميديا.',
 ctaStart:'ابعتلي صورة منتجك على واتساب ↗',
-pLabel:'01 — قبل وبعد',pH:'من الصورة <b>←</b> للنتيجة<b>.</b>',
+pLabel:'01 — قبل وبعد',pH:'من الصورة <b class="g">←</b> للنتيجة<b>.</b>',
 pNote:'كل حملة بتبدأ بصورة بسيطة من منتجك. نفس المنتج في مشهد جديد، وقبل التسليم بقارن الشكل واللون واللوجو بصورتك الأصلية.',
-c1:'01 الصورة الأصلية',c2:'02 اللوجو · مطابق',c3:'03 مشهد جديد',c4:'04 اللون · مطابق',c5:'05 الشكل · مطابق',c6:'صورة الحملة النهائية',
+c1:'01 الصورة الأصلية',pk0:'الصورة الأصلية',pk1:'اللوجو · مطابق',pk2:'اللون · مطابق',pk3:'الشكل · مطابق',c2:'02 اللوجو · مطابق',c3:'03 مشهد جديد',c4:'04 اللون · مطابق',c5:'05 الشكل · مطابق',c6:'صورة الحملة النهائية',
 st1:'01 ابعت صورة واحدة',st2:'02 توليد وتحسين الدقة',st3:'03 لمسة أخيرة بإيدي',st4:'04 التسليم',
 fLabel:'02 — الأفلام',fTitle:'أفلام إعلانية<br>بالذكاء الاصطناعي<b>.</b>',
 fNote:'أفلام إعلانية قصيرة بتتعمل بالذكاء الاصطناعي من صور المنتج والشخصيات المرجعية، وبتتظبط في المونتاج لحد النسخة النهائية. شوف كل فيلم وهو بيتحرك، واضغط عليه تشوفه بالصوت.',
@@ -114,7 +114,7 @@ p3h:'لمسة أخيرة بإيدي',p3p:'كل صورة بتتظبط وبتتر�
 fpTitle:'حقوق الاستخدام',fpP:'كل صورة وفيلم نهائي من حقك تستخدمه في إعلاناتك ومتجرك والسوشيال والطباعة. وصور منتجاتك ولوجوهاتك تفضل ملكك. الصور المتولّدة بالذكاء الاصطناعي بتخضع لشروط أدوات التوليد، عشان كده مقدرش أوعد بتسجيل حقوق ملكية حصرية.',
 aLabel:'05 — عني',aTitle:'ورا<br>الشغل<b>.</b>',
 aBody:'أنا <b>عبدالرحمن</b>، فنان بصري من الجيزة، عندي ست سنين شغل فعلي في الريتاتش والتصوير ومونتاج الفيديو، ودلوقتي بركّز على صور المنتجات والأزياء بالذكاء الاصطناعي. أنا اللي بحدد الاتجاه الفني لكل حملة، وبولّد المشاهد، وبعدين بريتّش كل صورة وأراجعها بنفسي.',
-cKick:'تواصل',cTitle:'عندك صورة لمنتجك<br>جاهزة<b>?</b>',
+cKick:'تواصل',cTitle:'عندك صورة لمنتجك<br>جاهزة<b class="g">?</b>',
 cP:'ابعتلي صورة واحدة لمنتجك وسطرين عن اللي محتاجه، وهرد عليك بأفكار وسعر.',
 ctaContact:'ابعتلي صورة منتجك على واتساب ↗',
 lPhone:'تليفون',lMail:'إيميل',lMostaql:'مستقل',lFreelancer:'فريلانسر',ftB:'من الجيزة · بنشتغل مع العالم كله',
@@ -157,42 +157,19 @@ var tiles=$$('.tile');
 function heroPar(){var y=window.scrollY;if(y>window.innerHeight*1.3)return;tiles.forEach(function(t){var k=parseFloat(t.dataset.par)||.06;t.firstElementChild.style.transform='translateY('+(-y*k)+'px)'})}
 
 /* ---------- proof (scroll-driven) ---------- */
-var proof=$('#proof'),stage=$('#stage'),lyrs={};$$('.lyr').forEach(function(l){lyrs[l.dataset.k]=l});
-var DEF={ref:[430,430,-560,-60,140,20,0],logo:[300,380,-190,-290,280,12,-4],scene:[330,420,520,-230,-120,-18,2],col:[330,230,520,200,200,-10,0],shape:[400,300,-70,250,-140,6,12]};
+var proof=$('#proof'),pRes=$('#pRes'),pLine=$('#pLine'),pTagA=$('#pTagA'),pTagB=$('#pTagB'),pPip=$('#pPip'),pChecks=$$('#pChecks .pchip');
 var steps=$$('#steps li'),proofBar=$('#proofBar');
 function proofUpdate(){
   var r=proof.getBoundingClientRect(),H=window.innerHeight,total=r.height-H,p=C(-r.top/total);
   if(r.bottom<-50||r.top>H+50)return;
-  var W=window.innerWidth,mob=W<900,rtl=document.documentElement.dir==='rtl',u=(mob?Math.min(W/430,H/1100):Math.min(W/1440,H/900))*0.76,xs=mob?.42:1,ys=mob?.72:1;
-  var appear=P(p,0,.08),spread=P(p,.12,.40),conv=P(p,.50,.66),land=P(p,.62,.78),fin=P(p,.80,1);
-  var k=spread*(1-conv),sc=L(1,.88,conv);
-  var sr=stage.getBoundingClientRect(),cx=sr.left||W*.5,cy=sr.top||H*(mob?.52:.55);
-  var ymin=mob?250:300, ymax=mob?H-268:H-188;
-  Object.keys(DEF).forEach(function(key,i){
-    var d=DEF[key],el=lyrs[key],fl=Math.sin(p*14+i*1.7)*14*k;
-    var w=d[0]*u,h=d[1]*u;
-    el.style.width=w+'px';el.style.height=h+'px';el.style.left=-w/2+'px';el.style.top=-h/2+'px';
-    var tx=d[2]*xs*k*u,ty=(d[3]*ys*k+fl)*u;
-    var pz=d[4]*k, per=1800/Math.max(500,1800-pz);
-    var we=w*sc*per*1.05, he=h*sc*per*1.05;
-    var lo=62-cx+we/2, hi=W-62-cx-we/2;
-    tx=lo>hi?(lo+hi)/2:C(tx,lo,hi);
-    var ylo=ymin-cy+he/2, yhi=ymax-cy-he/2;
-    ty=ylo>yhi?(ylo+yhi)/2:C(ty,ylo,yhi);
-    el.style.transform='translate3d('+tx+'px,'+ty+'px,'+(d[4]*k)+'px) rotateY('+(d[5]*k)+'deg) rotateX('+(d[6]*k)+'deg) scale('+sc+')';
-    if(key==='ref'){el.style.opacity=appear*(1-P(p,.58,.68));el.style.clipPath='inset(0 0 '+((1-appear)*100)+'% 0)'}
-    else{el.style.opacity=C((spread-.12)*4)*(1-P(p,.52,.62));}
-    var chip=el.querySelector('.chip');if(chip)chip.style.opacity=(key==='ref'?appear:C((spread-.5)*3))*(1-conv);
-  });
-  var res=lyrs.res,rs=mob?.62:(rtl?.76:1);
-  var rw=480*u*rs,rh=600*u*rs;
-  res.style.width=rw+'px';res.style.height=rh+'px';res.style.left=-rw/2+'px';res.style.top=-rh/2+'px';
-    var rxmin=mob?10:(rtl?10:W*.5+64), rxmax=mob?W-40:(rtl?W*.5-40:W-40), rymin=mob?40:60;
-  var rx=C(0,rxmin-cx+rw/2,rxmax-cx-rw/2), ry=C(0,rymin-cy+rh/2,ymax-cy-rh/2);
-  res.style.opacity=land;res.style.transform='translate3d('+rx+'px,'+ry+'px,'+L(-200,60,land)+'px) scale('+(L(.8,1+fin*.04,land))+')';
-  res.style.filter='blur('+((1-land)*10)+'px)';res.style.clipPath='polygon(0 0,'+L(0,140,land)+'% 0,'+L(-40,100,land)+'% 100%,0 100%)';
-  stage.style.transform='rotateY('+(Math.sin(p*5)*6)+'deg) rotateX('+(Math.cos(p*4)*2)+'deg)';
-  var on=p>=.74?3:p>=.55?2:p>=.14?1:0;steps.forEach(function(s,i){s.classList.toggle('on',i===on)});
+  var rtl=document.documentElement.dir==='rtl';
+  var wipe=P(p,.10,.58), e=wipe*wipe*(3-2*wipe), x=(1-e)*100;
+  pRes.style.clipPath=rtl?'inset(0 0 0 '+x+'%)':'inset(0 '+x+'% 0 0)';
+  pLine.style.opacity=(wipe>0.01&&wipe<0.94)?1:0;pLine.style.insetInlineStart=(e*100)+'%';
+  pTagA.style.opacity=1-P(wipe,.35,.55);pTagB.style.opacity=P(wipe,.6,.85);
+  var pip=P(p,.58,.72);pPip.style.opacity=pip;pPip.style.transform='translateY('+((1-pip)*16)+'px)';
+  pChecks.forEach(function(c,i){var v=P(p,.66+i*.08,.74+i*.08);c.style.opacity=v;c.style.transform='translateY('+((1-v)*8)+'px)'});
+  var on=p>=.84?3:p>=.58?2:p>=.1?1:0;steps.forEach(function(s,i){s.classList.toggle('on',i===on)});
   proofBar.style.width=(p*100)+'%';
 }
 
