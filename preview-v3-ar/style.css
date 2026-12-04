@@ -119,7 +119,9 @@ body.ready .tile:nth-child(2){transition-delay:.12s}body.ready .tile:nth-child(3
 .jump-list{display:grid;grid-template-columns:repeat(3,1fr);gap:0 40px;margin-top:18px}
 .jump-list button{display:flex;gap:16px;align-items:baseline;text-align:left;padding:13px 0;border-bottom:1px solid var(--lined);font:400 18px var(--grot);transition:color .2s,padding .3s}
 .jump-list button:hover{color:var(--acc);padding-left:8px}
-.jump-list button span{font:500 12px var(--grot);letter-spacing:.04em;color:var(--mutd)}
+.jump-list button span{font:500 12px var(--grot);letter-spacing:.04em;color:var(--mutd);flex:0 0 auto}
+.jump-list button i{font-style:normal;flex:1 1 auto;min-width:0}
+.jump-list button{min-width:0}
 
 /* process */
 .process{padding:clamp(70px,10vw,140px) 0}
@@ -192,7 +194,11 @@ body.lb-open{overflow:hidden}
  .film-row{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;padding-bottom:10px;-webkit-overflow-scrolling:touch}
  .film{flex:0 0 72%;scroll-snap-align:start}
  .proc{grid-template-columns:1fr}
- .jump-list{grid-template-columns:1fr}
+ .jump{padding:30px var(--pad) 34px}
+ .jump-list{grid-template-columns:1fr 1fr;gap:0 22px;margin-top:14px}
+ .jump-list button{padding:6px 0;border-bottom:0;font-size:14px;gap:9px;min-height:0;line-height:1.25}
+ .jump-list button span{font-size:11px}
+ .jump-list button:hover{padding-left:0}
  .work{height:auto}
  .work-sticky{position:relative;height:auto;overflow:visible;padding-top:70px}
  .work .sec-h{display:block}
@@ -346,3 +352,9 @@ html[dir=rtl] .proof-h{font-size:clamp(30px,3.7vw,62px);white-space:normal}
 @media (max-width:900px) and (max-height:700px){.proof-p{display:none}}
 
 @media (max-width:900px){.links{grid-template-columns:1fr}.links a{font-size:16px}.links li{padding:12px 0}}
+
+/* phone: series index, two compact columns */
+@media (max-width:900px){
+ .jump-list button{min-height:34px;padding:5px 0}
+ .jump .m{font-size:11px;color:var(--mutd)}
+}
