@@ -195,7 +195,7 @@ body.lb-open{overflow:hidden}
  .film{flex:0 0 72%;scroll-snap-align:start}
  .proc{grid-template-columns:1fr}
  .jump{padding:30px var(--pad) 34px}
- .jump-list{grid-template-columns:1fr 1fr;gap:0 22px;margin-top:14px}
+ .jump-list{grid-template-columns:1fr 1fr;grid-template-rows:repeat(9,auto);grid-auto-flow:column;gap:0 22px;margin-top:14px}
  .jump-list button{padding:6px 0;border-bottom:0;font-size:14px;gap:9px;min-height:0;line-height:1.25}
  .jump-list button span{font-size:11px}
  .jump-list button:hover{padding-left:0}
