@@ -17,6 +17,10 @@
 <meta name="twitter:description" content="AI product campaigns, fashion editorials and short ad films created from your product photos. Based in Giza, working worldwide.">
 <meta name="twitter:image" content="https://abdelrahman592.github.io/photos/gown-limo.webp">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "ProfessionalService", "name": "Abdelrahman Ali | AI Product & Fashion Photography", "url": "https://abdelrahman592.github.io/", "image": "https://abdelrahman592.github.io/photos/gown-limo.webp", "description": "AI product campaigns, fashion editorials and short ad films created from your product photos.", "areaServed": "Worldwide", "address": {"@type": "PostalAddress", "addressLocality": "Giza", "addressCountry": "EG"}, "founder": {"@type": "Person", "name": "Abdelrahman Ali", "url": "https://abdelrahman592.github.io/"}, "knowsAbout": ["AI product photography", "AI fashion photography", "AI ad films", "Retouching"], "sameAs": ["https://www.instagram.com/abdelra7man_alii", "https://www.linkedin.com/in/abdelrahman-visuals", "https://www.fiverr.com/abdelrahman592", "https://mostaql.com/u/abdelrahman592", "https://www.freelancer.com/u/abdelrahmana520"]}</script>
+<script>(function(){try{var r=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;var seen=false;try{seen=!!sessionStorage.getItem('cine_intro');}catch(e){}
+window.__CINE_INTRO__=r?'off':(seen?'short':'full');
+if(window.__CINE_INTRO__!=='off'){document.documentElement.classList.add('cine-intro-pending');setTimeout(function(){document.documentElement.classList.remove('cine-intro-pending');document.documentElement.classList.add('cine-intro-failsafe');},4000);}}catch(e){}})();</script>
+<link rel="stylesheet" href="cine.css">
 <link href="preview-v4/fonts/fonts.css" rel="stylesheet">
 <style>
 :root{
@@ -375,6 +379,12 @@ html[dir=rtl] .hero h1 .row{overflow:visible}
 </head>
 <body>
 
+<div id="cineIntro" aria-hidden="true">
+  <div class="ci-line"></div>
+  <div class="ci-mono"><span class="ci-mask"><span class="ci-a">A</span></span><span class="ci-dot">.</span></div>
+  <div class="ci-frame"><img src="preview-v4/photos/gown-limo.webp" alt=""></div>
+</div>
+
 <div id="loader" aria-hidden="true">
   <div class="mono">A<span>.</span></div>
   <div class="tag">AI Product &amp; Fashion Photography</div>
@@ -438,6 +448,96 @@ cards.forEach(function(c,k){var si=order[k];var u=pick(SER[si].filter(ok));var i
 <div class="marquee" aria-hidden="true"><div class="track" id="mq1"></div></div>
 
 <!-- PROOF: source -> result -->
+<section class="cine-s2" id="cineS2" aria-labelledby="cineS2t">
+  <div class="s2-wrap">
+    <div class="s2-head">
+      <span class="s2-mark" aria-hidden="true"></span>
+      <span class="s2-label" data-i18n="s2lbl">Production</span>
+    </div>
+    <h2 class="s2-title" id="cineS2t"><span class="row"><span data-i18n="s2ttl">A traditional shoot takes<span class="dot">.</span></span></span></h2>
+    <ol class="s2-list">
+      <li class="s2-row"><span class="s2-k" data-i18n="s2r1k">Model</span><span class="s2-v" data-i18n="s2r1v">a face and a body</span><i class="s2-rule" aria-hidden="true"></i></li>
+      <li class="s2-row"><span class="s2-k" data-i18n="s2r2k">Location</span><span class="s2-v" data-i18n="s2r2v">a place that fits</span><i class="s2-rule" aria-hidden="true"></i></li>
+      <li class="s2-row"><span class="s2-k" data-i18n="s2r3k">Lighting &amp; gear</span><span class="s2-v" data-i18n="s2r3v">lights, stands, a camera</span><i class="s2-rule" aria-hidden="true"></i></li>
+      <li class="s2-row"><span class="s2-k" data-i18n="s2r4k">Crew</span><span class="s2-v" data-i18n="s2r4v">stylist, assistant, retoucher</span><i class="s2-rule" aria-hidden="true"></i></li>
+      <li class="s2-row"><span class="s2-k" data-i18n="s2r5k">A day on set</span><span class="s2-v" data-i18n="s2r5v">and another day to fix it</span><i class="s2-rule" aria-hidden="true"></i></li>
+    </ol>
+    <div class="s2-thumbs" aria-hidden="true">
+      <img src="preview-v4/photos/gown-stairs.webp" alt="" loading="lazy" decoding="async">
+      <img src="preview-v4/photos/ctre-group.webp" alt="" loading="lazy" decoding="async">
+      <img src="preview-v4/photos/frag-hero.webp" alt="" loading="lazy" decoding="async">
+    </div>
+    <figure class="s2-out">
+      <img src="preview-v4/sources/samba-ref.webp" alt="One simple source photo of a sneaker" loading="lazy" decoding="async">
+      <figcaption data-i18n="s2outt">One photo. That's the whole list.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="cine-s3" id="cineS3" aria-label="Product photo to campaign image">
+  <div class="s3-stage">
+    <canvas class="s3-canvas" aria-hidden="true"></canvas>
+    <div class="s3-fallback" aria-hidden="true">
+      <img class="s3-fb-src" src="preview-v4/sources/samba-ref.webp" alt="">
+      <img class="s3-fb-res" src="preview-v4/photos/samba-float.webp" alt="">
+    </div>
+    <div class="s3-hud">
+      <span class="s3-cap s3-cap-a" data-i18n="s3capA">Source photo</span>
+      <span class="s3-cap s3-cap-b" data-i18n="s3capB">Campaign image</span>
+    </div>
+    <p class="s3-sr">A plain product photo of a sneaker turning into a finished campaign image.</p>
+  </div>
+</section>
+
+<section class="cine-s4" id="cineS4" aria-label="How a campaign image is built">
+  <div class="s4-stage">
+    <p class="s4-kick"><i></i><span data-i18n="s4kick">Process</span></p>
+    <div class="s4-frame" aria-hidden="true">
+      <img class="s4-l s4-l1" src="preview-v4/sources/gown-ref.webp" alt="" loading="lazy" decoding="async">
+      <img class="s4-l s4-l2" src="preview-v4/photos/gown-limo2.webp" alt="" loading="lazy" decoding="async">
+      <img class="s4-l s4-l3" src="preview-v4/photos/gown-detail.webp" alt="" loading="lazy" decoding="async">
+      <img class="s4-l s4-l4" src="preview-v4/photos/gown-stairs.webp" alt="" loading="lazy" decoding="async">
+      <img class="s4-l s4-l5" src="preview-v4/photos/gown-limo.webp" alt="" loading="lazy" decoding="async">
+      <img class="s4-final" src="preview-v4/photos/gown-limo.webp" alt="" loading="lazy" decoding="async">
+    </div>
+    <ol class="s4-labels"><li data-i="0"><span data-i18n="s4l1">Product</span></li><li data-i="1"><span data-i18n="s4l2">Model</span></li><li data-i="2"><span data-i18n="s4l3">Styling</span></li><li data-i="3"><span data-i18n="s4l4">Environment</span></li><li data-i="4"><span data-i18n="s4l5">Lighting</span></li><li data-i="5"><span data-i18n="s4l6">Composition</span></li></ol>
+    <p class="s4-sr">A product photo, a model frame, a styling detail, an environment frame and a lighting pass assemble into one finished campaign image.</p>
+  </div>
+</section>
+
+<section class="cine-s5" id="cineS5" aria-label="Campaign images">
+  <div class="s5-stage">
+    <div class="s5-track" data-lenis-prevent><figure class="s5-f s5-tall" data-s="0"><img src="preview-v4/photos/gown-stairs.webp" alt="" loading="lazy" decoding="async"><i class="s5-shade"></i></figure><figure class="s5-f s5-sq" data-s="1"><img src="preview-v4/photos/derby-hero.webp" alt="" loading="lazy" decoding="async"><i class="s5-shade"></i></figure><figure class="s5-f s5-tall" data-s="2"><img src="preview-v4/photos/croc-dramatic.webp" alt="" loading="lazy" decoding="async"><i class="s5-shade"></i></figure><figure class="s5-f s5-wide" data-s="3"><img src="preview-v4/photos/frag-hero.webp" alt="" loading="lazy" decoding="async"><i class="s5-shade"></i></figure><figure class="s5-f s5-sq" data-s="0"><img src="preview-v4/photos/ctre-group.webp" alt="" loading="lazy" decoding="async"><i class="s5-shade"></i></figure><figure class="s5-f s5-tall" data-s="1"><img src="preview-v4/photos/asics-hero.webp" alt="" loading="lazy" decoding="async"><i class="s5-shade"></i></figure><figure class="s5-f s5-sq" data-s="2"><img src="preview-v4/photos/eye-1.webp" alt="" loading="lazy" decoding="async"><i class="s5-shade"></i></figure><figure class="s5-f s5-tall" data-s="3"><img src="preview-v4/photos/gold-hero.webp" alt="" loading="lazy" decoding="async"><i class="s5-shade"></i></figure><figure class="s5-f s5-wide" data-s="0"><img src="preview-v4/photos/denim-hero.webp" alt="" loading="lazy" decoding="async"><i class="s5-shade"></i></figure></div>
+    <div class="s5-hud" aria-hidden="true"><span class="s5-num">01</span><span class="s5-of">/ 09</span><b class="s5-series" data-i18n="s5s0">Fashion</b></div>
+    <div class="s5-names" hidden><span data-i18n="s5s0">Fashion</span><span data-i18n="s5s1">Footwear</span><span data-i18n="s5s2">Bags &amp; Eyewear</span><span data-i18n="s5s3">Beauty &amp; Fragrance</span></div>
+    <a class="s5-end" href="#work"><span data-i18n="s5end">See every image</span> <em aria-hidden="true">&rarr;</em></a>
+  </div>
+</section>
+
+<section class="cine-s6" id="cineS6" aria-label="Campaign films">
+  <div class="s6-stage">
+    <img class="s6-side s6-prev" alt="" aria-hidden="true">
+    <div class="s6-frame"><div class="s6-v" data-i="0"><video src="" data-src="videos/c1.mp4" poster="videos/c1.jpg" muted loop playsinline preload="none" disableremoteplayback aria-label="Campaign film 1 of 4"></video><i class="s6-bar"></i></div><div class="s6-v" data-i="1"><video src="" data-src="videos/c2.mp4" poster="videos/c2.jpg" muted loop playsinline preload="none" disableremoteplayback aria-label="Campaign film 2 of 4"></video><i class="s6-bar"></i></div><div class="s6-v" data-i="2"><video src="" data-src="videos/c3.mp4" poster="videos/c3.jpg" muted loop playsinline preload="none" disableremoteplayback aria-label="Campaign film 3 of 4"></video><i class="s6-bar"></i></div><div class="s6-v" data-i="3"><video src="" data-src="videos/c4.mp4" poster="videos/c4.jpg" muted loop playsinline preload="none" disableremoteplayback aria-label="Campaign film 4 of 4"></video><i class="s6-bar"></i></div><i class="s6-dip"></i></div>
+    <img class="s6-side s6-next" alt="" aria-hidden="true">
+    <div class="s6-hud"><span class="s6-film"><span data-i18n="s6film">Film</span> <b class="s6-n">01</b> / 04</span><span class="s6-meta">9:16</span><button class="s6-pause" type="button" data-i18n="s6pause">Pause</button></div>
+    <div class="s6-names" hidden><span data-i18n="s6pause">Pause</span><span data-i18n="s6play">Play</span></div>
+  </div>
+</section>
+
+<section class="cine-s7" id="cineS7" aria-label="Series index">
+  <div class="s7-list">
+    <span class="s7-label" data-i18n="s7lbl">The index</span>
+    <span class="s7-live" aria-live="polite"></span>
+    <a class="s7-row on" href="#s0" data-i="0" data-img="preview-v4/photos/gown-limo.webp" data-cls="f0"><b class="s7-num">01</b><span class="s7-name" data-i18n="s0t">Fashion</span><span class="s7-count">19 <i data-i18n="s7ph">photos</i></span></a>
+    <a class="s7-row" href="#s1" data-i="1" data-img="preview-v4/photos/samba-onfeet.webp" data-cls="f1"><b class="s7-num">02</b><span class="s7-name" data-i18n="s1t">Footwear</span><span class="s7-count">7 <i data-i18n="s7ph">photos</i></span></a>
+    <a class="s7-row" href="#s2" data-i="2" data-img="preview-v4/photos/obag-hero.webp" data-cls="f2"><b class="s7-num">03</b><span class="s7-name" data-i18n="s2t">Bags &amp; Eyewear</span><span class="s7-count">9 <i data-i18n="s7ph">photos</i></span></a>
+    <a class="s7-row" href="#s3" data-i="3" data-img="preview-v4/photos/gold-hero.webp" data-cls="f3"><b class="s7-num">04</b><span class="s7-name" data-i18n="s3t">Beauty &amp; Fragrance</span><span class="s7-count">8 <i data-i18n="s7ph">photos</i></span></a>
+  </div>
+  <div class="s7-stage f0" aria-hidden="true">
+    <img class="s7-img on" loading="lazy" decoding="async" src="preview-v4/photos/gown-limo.webp" alt="">
+    <img class="s7-img" decoding="async" alt="">
+  </div>
+</section>
 <section class="sec" id="proof">
   <div class="sec-head">
     <p class="sec-label" data-i18n="pLabel">01 &mdash; Proof</p>
@@ -635,6 +735,15 @@ cards.forEach(function(c,k){var si=order[k];var u=pick(SER[si].filter(ok));var i
 </section>
 
 <!-- CONTACT -->
+<section class="cine-s8" id="cineS8" aria-label="Ending">
+  <div class="s8-stage">
+    <img class="s8-img" loading="lazy" decoding="async" src="preview-v4/photos/gown-limo.webp" alt="">
+    <div class="s8-bar s8-bar-t" aria-hidden="true"></div>
+    <div class="s8-bar s8-bar-b" aria-hidden="true"></div>
+    <p class="s8-line"><span data-i18n="s8line">One photo</span><span class="s8-per" aria-hidden="true"></span></p>
+    <div class="s8-orb" aria-hidden="true"></div>
+  </div>
+</section>
 <section class="contact" id="contact">
   <p class="c-kick" data-fade data-i18n="cKick">Contact</p>
   <h2>
@@ -845,7 +954,7 @@ if(fine && !reduced){
 /* smooth scroll + animations */
 var lenis=null;
 if(!reduced && hasGSAP && typeof Lenis!=='undefined'){
-  lenis=new Lenis({lerp:.09});
+  lenis=new Lenis({lerp:.09,lagSmoothing:0});
   lenis.on('scroll',ScrollTrigger.update);
   gsap.ticker.add(function(t){ lenis.raf(t*1000); });
   gsap.ticker.lagSmoothing(0);
@@ -854,9 +963,12 @@ if(!reduced && hasGSAP && typeof Lenis!=='undefined'){
   });
 }
 var loader=document.getElementById('loader');
-if(reduced || !hasGSAP){
+var cineIntro=!!(window.__CINE_INTRO__&&window.__CINE_INTRO__!=='off');
+if(reduced || !hasGSAP || cineIntro){
   loader.style.display='none';
-}else{
+}
+if(!reduced && hasGSAP){
+  if(!cineIntro){
   var cnt={v:0}, lc=document.getElementById('loadCount');
   /* split hero wordmark into chars for the kinetic reveal */
   (function(){
@@ -879,6 +991,7 @@ if(reduced || !hasGSAP){
     .from('[data-fade]',{y:26,opacity:0,duration:.8,stagger:.1,ease:'power3.out'},'-=.6')
     .fromTo('.hcard',{clipPath:'inset(100% 0 0 0)'},{clipPath:'inset(0% 0 0 0)',duration:1.1,stagger:.09,ease:'power4.inOut'},'-=.55')
     .fromTo('.hcard img',{scale:1.3},{scale:1,duration:1.5,stagger:.09,ease:'power3.out'},'<');
+  }
 
   /* staggered scroll entrances: left-to-right cascade per grid (awwwards staggered-grid-reveal pattern) */
   gsap.utils.toArray('.sgrid').forEach(function(grid){
@@ -973,6 +1086,14 @@ heroSub:'<b>Campaign images and short ad films</b> for your product, starting fr
 ctaStart:'Send one product photo on WhatsApp &#8599;',
 pLabel:'01 &mdash; Proof',pT1:'Source &#8594;',pT2:'Result<span class="gold">.</span>',
 pNote:'Every campaign starts from a simple photo of your product. Same product, new scene: shape, colour and logo are checked against your photo before delivery.',
+s2lbl:'Production',s2ttl:'A traditional shoot takes<span class="dot">.</span>',
+s2r1k:'Model',s2r1v:'a face and a body',s2r2k:'Location',s2r2v:'a place that fits',s2r3k:'Lighting &amp; gear',s2r3v:'lights, stands, a camera',s2r4k:'Crew',s2r4v:'stylist, assistant, retoucher',s2r5k:'A day on set',s2r5v:'and another day to fix it',
+s2outt:'One photo. That&rsquo;s the whole list.',
+s6film:'Film',s6pause:'Pause',s6play:'Play',
+s7lbl:'The index',s7ph:'photos',s8line:'One photo',
+s5s0:'Fashion',s5s1:'Footwear',s5s2:'Bags &amp; Eyewear',s5s3:'Beauty &amp; Fragrance',s5end:'See every image',
+s3capA:'Source photo',s3capB:'Campaign image',
+s4kick:'Process',s4l1:'Product',s4l2:'Model',s4l3:'Styling',s4l4:'Environment',s4l5:'Lighting',s4l6:'Composition',
 duoRef:'Reference',duoRes:'Result',duoCapL:'Source reference',duoCapR:'Final campaign image',
 fLabel:'02 &mdash; Films',fT1:'AI Ad',fT2:'Films<span class="gold">.</span>',
 fNote:'Short ad films built with AI from product and character references, edited to final cut. Preview each film in motion, tap to watch with sound.',
@@ -1011,6 +1132,14 @@ heroSub:'<b>صور حملات وأفلام إعلانية بالذكاء الا�
 ctaStart:'ابعت صورة منتجك على واتساب ↗',
 pLabel:'01 — البرهان',pT1:'من صورة',pT2:'لنتيجة<span class="gold">.</span>',
 pNote:'كل حملة بتبدأ من صورة بسيطة لمنتجك. نفس المنتج في مشهد جديد، وبنراجع الشكل واللون واللوجو على صورتك قبل التسليم.',
+s2lbl:'الإنتاج',s2ttl:'التصوير التقليدي بياخد<span class="dot">.</span>',
+s2r1k:'موديل',s2r1v:'وش وجسم',s2r2k:'لوكيشن',s2r2v:'مكان يليق',s2r3k:'إضاءة ومعدات',s2r3v:'كشافات وحوامل وكاميرا',s2r4k:'فريق',s2r4v:'ستايليست ومساعد وريتاشر',s2r5k:'يوم تصوير',s2r5v:'ويوم تاني للتصليح',
+s2outt:'صورة واحدة. دي القايمة كلها.',
+s6film:'فيلم',s6pause:'إيقاف',s6play:'تشغيل',
+s7lbl:'الفهرس',s7ph:'صور',s8line:'صورة واحدة',
+s5s0:'أزياء',s5s1:'أحذية',s5s2:'شنط ونظارات',s5s3:'جمال وعطور',s5end:'شوف كل الصور',
+s3capA:'صورة المنتج',s3capB:'صورة الحملة',
+s4kick:'العملية',s4l1:'المنتج',s4l2:'الموديل',s4l3:'الستايل',s4l4:'المكان',s4l5:'الإضاءة',s4l6:'التكوين',
 duoRef:'الصورة الأصلية',duoRes:'النتيجة',duoCapL:'الصورة المرجعية',duoCapR:'صورة الحملة النهائية',
 fLabel:'02 — الأفلام',fT1:'أفلام إعلانية',fT2:'بالذكاء الاصطناعي<span class="gold">.</span>',
 fNote:'أفلام إعلانية قصيرة اتبنت بالذكاء الاصطناعي من مراجع للمنتج والشخصية، واتمونتجت لنسخة نهائية. شوف كل فيلم وهو بيتحرك، ودوس عليه عشان تسمعه بالصوت.',
@@ -1180,3 +1309,5 @@ if(pairs.length>tgt.length+1)tgt.forEach(function(d){var a=d.querySelector('.duo
 
 <!-- restructure v2: AR/EN toggle, 5 series, WhatsApp-first CTA -->
 <link rel="stylesheet" href="v2.css"><script src="v2.js" defer></script>
+<script src="cine-gl.js" defer></script>
+<script src="cine.js" defer></script>
