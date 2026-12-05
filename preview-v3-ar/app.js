@@ -124,7 +124,7 @@ function openLb(s){
   $('#lbNo').textContent=s.single?s.no:s.no+' / 18';$('#lbTitle').textContent=s.t;$('#lbCap').textContent=s.cap;
   $('#lbCount').textContent=s.single?'Preview':(s.vid?'Fashion film · '+s.dur:'Showing '+s.im.length+' of '+s.cnt+' images');
   var pr=$('#lbPair');pr.innerHTML='';
-  if(s.ref&&!s.single){var f1=document.createElement('figure');f1.innerHTML='<img src="sources/'+s.ref+'-ref.jpg" alt="Source reference"><figcaption>Source reference</figcaption>';
+  if(s.ref&&!s.single){var f1=document.createElement('figure');f1.innerHTML='<img src="../sources/'+s.ref+'-ref.jpg" alt="Source reference"><figcaption>Source reference</figcaption>';
     var f2=document.createElement('figure');f2.innerHTML='<img src="'+(s.vid?s.poster:pimg(s.im[0]))+'" alt="Final campaign image"><figcaption>'+(s.vid?'Film frame':'Final campaign image')+'</figcaption>';pr.appendChild(f1);pr.appendChild(f2)}
   lb.hidden=false;document.body.classList.add('lb-open');requestAnimationFrame(function(){lb.classList.add('show')});
   show(0);$('#lbX').focus();
